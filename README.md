@@ -980,7 +980,7 @@ deepcoin/
 | **Company** | YEBNI -- Information & Communication, Tunisia |
 | **Project type** | PFE -- 6-month |
 | **Period** | February - August 2026 |
-| **Student** | Dhia Chaieb -- dhiashayeb6@gmail.com |
+| **Student** | Dhia Chaieb -- [LinkedIn](https://www.linkedin.com/in/dhia-shayeb/) |
 | **GitHub** | ChaiebDhia/DeepCoin-Core |
 | **Dataset** | Corpus Nummorum v1 -- 115,160 images, 9,716 types (DFG-funded) |
 | **Domain** | Fine-grained visual recognition + archaeological numismatics |
