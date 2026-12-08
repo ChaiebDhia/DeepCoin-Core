@@ -77,7 +77,7 @@ pytest --collect-only -q
 To run inference or spin up the web application locally for yourself:
 1. **Provide the Weights:** You will need to either:
    - Run the training pipeline locally via `python scripts/train.py` (requires raw dataset).
-   - **Reach out directly to me** for the pre-compiled `.pth` checkpoints and the raw `.json` knowledge-base corpus to inject into your `/models/` directory.
+   - **Message me on [LinkedIn](https://www.linkedin.com/in/dhia-shayeb/)** for the pre-compiled `.pth` checkpoints and the raw `.json` knowledge-base corpus to inject into your `/models/` directory.
 2. **Environment:** Setup via `pip install -r requirements.txt` on a strict **Python 3.11** virtual environment (optimized heavily for PyTorch 2.6 + `asyncio` compatibility on Windows).
 3. **Boot:** Run `uvicorn src.api.main:app --port 8000` (FastAPI backend) and `npm run dev` in the `/frontend` directory (Next.js 15).
 
@@ -133,7 +133,7 @@ Museums, auction houses, and research institutions need a system that can:
 DeepCoin-Core addresses all six requirements -- not as a demo, but as production software with security hardening, monitoring, and comprehensive test coverage.
 
 > **PFE (Final Year Engineering Internship)** -- ESPRIT (Ecole Supérieure Privée d'Ingénierie et de Technologies) x YEBNI, Tunisia
-> Student: **Dhia Chaieb** | dhiashayeb6@gmail.com | GitHub: ChaiebDhia
+> Student: **Dhia Chaieb** | [LinkedIn](https://www.linkedin.com/in/dhia-shayeb/) | GitHub: ChaiebDhia
 
 ---
 
@@ -251,7 +251,7 @@ Result: structured fields (date, mint, material, legends) are **copied from the 
 
 ## Build Layers -- The Full Engineering Map
 
-Each layer is implemented in code, committed to `main`, and running in production.
+Each layer is implemented in code, committed to `main`, and and runs end-to-end under Docker Compose.
 
 | # | Layer | Status | What Was Built |
 |---|-------|--------|----------------|
