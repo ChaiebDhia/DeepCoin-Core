@@ -8,14 +8,22 @@
 
 > **What this repository proves:** end-to-end ownership across AI research, backend architecture, frontend delivery, MLOps, and production hardening.
 
-[![Python 3.11](https://img.shields.io/badge/python-3.11-blue.svg)](https://python.org)
-[![PyTorch 2.6+cu124](https://img.shields.io/badge/PyTorch-2.6%2Bcu124-EE4C2C.svg)](https://pytorch.org)
-[![FastAPI 0.115+](https://img.shields.io/badge/FastAPI-0.115%2B-009688.svg)](https://fastapi.tiangolo.com)
-[![Next.js 15](https://img.shields.io/badge/Next.js-15-black.svg)](https://nextjs.org)
-[![LangGraph 0.3+](https://img.shields.io/badge/LangGraph-0.3%2B-FF6B35.svg)](https://langchain-ai.github.io/langgraph/)
-[![Tests 133/133](https://img.shields.io/badge/tests-133%2F133_pass-brightgreen.svg)](tests/)
-[![CI/CD](https://img.shields.io/badge/CI%2FCD-GitHub_Actions-2088FF.svg)](.github/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+<p align="center">
+  <a href="https://github.com/ChaiebDhia/DeepCoin-Core/actions/workflows/ci.yml"><img src="https://github.com/ChaiebDhia/DeepCoin-Core/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/ChaiebDhia/DeepCoin-Core/releases"><img src="https://img.shields.io/github/v/release/ChaiebDhia/DeepCoin-Core?display_name=tag&sort=semver&style=flat-square" alt="Release"></a>
+  <img src="https://img.shields.io/github/last-commit/ChaiebDhia/DeepCoin-Core?style=flat-square" alt="Last commit">
+  <img src="https://img.shields.io/github/license/ChaiebDhia/DeepCoin-Core?style=flat-square" alt="MIT">
+  <img src="https://img.shields.io/badge/top--1%20(held--out)-79.60%25-2ea44f?style=flat-square" alt="79.60% top-1, 5-view TTA">
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white&style=flat-square" alt="Python 3.11">
+  <img src="https://img.shields.io/badge/PyTorch-2.6-EE4C2C?logo=pytorch&logoColor=white&style=flat-square" alt="PyTorch 2.6">
+  <img src="https://img.shields.io/badge/LangGraph-0.3-1C3C3C?style=flat-square" alt="LangGraph 0.3">
+  <img src="https://img.shields.io/badge/FastAPI-0.115-009688?logo=fastapi&logoColor=white&style=flat-square" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Next.js-15-000000?logo=nextdotjs&style=flat-square" alt="Next.js 15">
+  <img src="https://img.shields.io/badge/PostgreSQL-17-4169E1?logo=postgresql&logoColor=white&style=flat-square" alt="PostgreSQL 17">
+  <img src="https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white&style=flat-square" alt="Docker Compose">
+</p>
 
 **Demo video (upload, prediction, Grad-CAM++ heatmap, PDF report):** https://drive.google.com/file/d/1h9oCTjKPBjwKcJZIw8yGZdergeoiyrFR/view?usp=sharing  
 *The monitoring stack (Prometheus, Grafana) and the active-learning loop are not shown in this cut.*
